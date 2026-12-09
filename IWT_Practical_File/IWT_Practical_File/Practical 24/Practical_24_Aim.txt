@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 24
+==================================================
+
+AIM:
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+KEY CONCEPTS:
+Mini project integrating HTML5, CSS3, Bootstrap, testing, optimization and deployment
+
+HTML / CSS FEATURES USED:
+Bootstrap navbar, gradient hero section, feature cards with hover transition, registration form, meta description, footer
+
+FILES IN THIS FOLDER:
+  - Practical_24.html (main program)
+  - Practical_24_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Internet connection is required for the Bootstrap CDN. Open Practical_24.html; deploy by renaming it to index.html in a GitHub Pages repository.
+
+EXPECTED OUTPUT:
+Responsive CSE TechHub site with hero banner, three feature cards and a workshop registration form.

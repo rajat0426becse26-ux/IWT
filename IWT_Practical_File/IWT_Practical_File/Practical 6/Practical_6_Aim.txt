@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 6
+==================================================
+
+AIM:
+A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+KEY CONCEPTS:
+HTML5 forms and form controls
+
+HTML / CSS FEATURES USED:
+<form>, input type text/password/radio/checkbox, <select>/<option>, <textarea>, submit and reset <button>, <label for>
+
+FILES IN THIS FOLDER:
+  - Practical_6.html (main program)
+  - Practical_6_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Open Practical_6.html, fill in the registration form and try the Register / Clear buttons.
+
+EXPECTED OUTPUT:
+Student registration form with all basic control types, styled in a card layout.

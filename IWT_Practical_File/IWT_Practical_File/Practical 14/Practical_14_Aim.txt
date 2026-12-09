@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 14
+==================================================
+
+AIM:
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+KEY CONCEPTS:
+CSS Flexbox
+
+HTML / CSS FEATURES USED:
+display:flex, flex-direction, flex-wrap, justify-content, align-items, gap, flex: 1 1 220px (grow/shrink/basis)
+
+FILES IN THIS FOLDER:
+  - Practical_14.html (main program)
+  - Practical_14_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Open Practical_14.html and resize the window to watch the dish cards wrap.
+
+EXPECTED OUTPUT:
+Responsive cafeteria menu with equal-height dish cards that wrap on smaller screens.

@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 12
+==================================================
+
+AIM:
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+KEY CONCEPTS:
+CSS selectors, specificity and inheritance
+
+HTML / CSS FEATURES USED:
+element (p), class (.highlight), ID (#student-banner), attribute (a[target=_blank]), descendant (.profile-card ul li), child (.profile-card > h3) selectors; inline style overriding
+
+FILES IN THIS FOLDER:
+  - Practical_12.html (main program)
+  - Practical_12_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Open Practical_12.html and inspect elements in DevTools > Styles to see which rule wins.
+
+EXPECTED OUTPUT:
+Student profile page showing how specificity decides colours (element < class < ID < inline) and how body styles are inherited.

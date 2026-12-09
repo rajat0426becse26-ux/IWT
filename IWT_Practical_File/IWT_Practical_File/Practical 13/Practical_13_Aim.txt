@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 13
+==================================================
+
+AIM:
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+KEY CONCEPTS:
+CSS box model
+
+HTML / CSS FEATURES USED:
+margin, padding, border, border-radius, background-color/image (gradient), width, height, box-sizing: border-box
+
+FILES IN THIS FOLDER:
+  - Practical_13.html (main program)
+  - Practical_13_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Open Practical_13.html; inspect a card in DevTools to view the box-model diagram.
+
+EXPECTED OUTPUT:
+Two service cards of identical 240px x 250px size, laid out side by side.

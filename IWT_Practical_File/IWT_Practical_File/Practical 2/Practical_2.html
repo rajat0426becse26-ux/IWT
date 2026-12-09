@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile - Rajat</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 30px 16px;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+        .profile-card {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 28px;
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+        }
+        .profile-header {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 20px;
+        }
+        .profile-photo {
+            width: 150px;
+            height: 180px;
+            object-fit: cover;
+            object-position: center 25%;
+            border-radius: 10px;
+            border: 3px solid #b91c1c;
+        }
+        h1 { color: #991b1b; margin: 0 0 8px; }
+        h2 { font-size: 18px; margin: 0 0 8px; }
+        h3 { color: #991b1b; margin-bottom: 8px; }
+        .details { line-height: 1.8; }
+        .section { margin-top: 22px; }
+        .tag {
+            display: inline-block;
+            background: #fee2e2;
+            color: #991b1b;
+            padding: 5px 10px;
+            margin: 4px 5px 4px 0;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+        a { color: #b91c1c; }
+        footer { margin-top: 24px; color: #64748b; font-size: 13px; text-align: center; }
+        @media (max-width: 520px) {
+            .profile-card { padding: 20px; }
+            .profile-photo { width: 125px; height: 150px; }
+        }
+    </style>
+</head>
+<body>
+    <main class="profile-card">
+        <header class="profile-header">
+            <img class="profile-photo" src="rajat-photo.webp" alt="Profile photograph of Rajat">
+            <div>
+                <h1>Rajat</h1>
+                <h2>B.E. Computer Science &amp; Engineering</h2>
+                <p class="details">
+                    <strong>Roll Number:</strong> 2610990426<br>
+                    <strong>University:</strong> Chitkara University, Punjab<br>
+                    <strong>Semester:</strong> 1st Semester
+                </p>
+            </div>
+        </header>
+
+        <section class="section">
+            <h3>About Me</h3>
+            <p>
+                Hello! I am Rajat, a first-year Computer Science and Engineering student
+                at <strong>Chitkara University, Punjab</strong>. I enjoy learning new
+                technologies, developing creative ideas, and improving my problem-solving
+                skills. I am especially interested in <em>web development</em>,
+                programming, and designing useful digital experiences.
+            </p>
+            <p>
+                My goal is to strengthen my technical knowledge and build practical
+                projects that solve real-world problems. I believe in continuous learning
+                and making steady progress through practice.
+            </p>
+        </section>
+
+        <section class="section">
+            <h3>My Hobbies and Interests</h3>
+            <span class="tag">Reading Books</span>
+            <span class="tag">Playing Cricket</span>
+            <span class="tag">Listening to Music</span>
+            <span class="tag">Exploring Technology</span>
+            <span class="tag">Coding</span>
+        </section>
+
+        <section class="section">
+            <h3>Technical Interests</h3>
+            <p>
+                <u>Areas I want to explore:</u> HTML5, CSS3, JavaScript, C Programming,
+                responsive web design, and user interface design.
+            </p>
+            <p>
+                I am working towards creating clean and accessible webpages using
+                modern web technologies. The chemical formula for water is
+                H<sub>2</sub>O and this is my 1<sup>st</sup> semester at university.
+            </p>
+        </section>
+
+        <section class="section">
+            <h3>Useful Links</h3>
+            <p>
+                Visit the <a href="https://www.chitkara.edu.in" target="_blank" rel="noopener">
+                Chitkara University official website</a> or explore
+                <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">
+                HTML documentation on MDN Web Docs</a>.
+            </p>
+        </section>
+
+        <footer>
+            Personal Profile | Rajat | Roll No. 2610990426
+        </footer>
+    </main>
+</body>
+</html>

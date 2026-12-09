@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 19
+==================================================
+
+AIM:
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+KEY CONCEPTS:
+Bootstrap components: navbar, cards, forms, buttons
+
+HTML / CSS FEATURES USED:
+navbar navbar-expand-lg, card/card-header/card-body, form-control, form-select, btn variants, grid columns
+
+FILES IN THIS FOLDER:
+  - Practical_19.html (main program)
+  - Practical_19_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Internet connection is required for the Bootstrap CDN. Open Practical_19.html.
+
+EXPECTED OUTPUT:
+Student portal with navbar, enrolled-subject card and a quick leave/query form.

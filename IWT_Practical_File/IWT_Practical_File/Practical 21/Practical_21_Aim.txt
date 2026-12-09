@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 21
+==================================================
+
+AIM:
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+KEY CONCEPTS:
+Cross-browser/screen-size testing and performance optimization
+
+HTML / CSS FEATURES USED:
+Minified CSS, no external image/CSS requests, Flexbox wrap, viewport meta tag
+
+FILES IN THIS FOLDER:
+  - Practical_21.html (main program)
+  - Practical_21_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Open Practical_21.html in Chrome, Firefox and Edge; test with DevTools device toolbar and Lighthouse.
+
+EXPECTED OUTPUT:
+Lightweight responsive TechFest event page with three event boxes.

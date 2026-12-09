@@ -1,0 +1,28 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 2
+==================================================
+
+AIM:
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+KEY CONCEPTS:
+HTML5 document structure, headings, paragraphs, text formatting, comments, hyperlinks
+
+HTML / CSS FEATURES USED:
+<!DOCTYPE html>, <html>, <head>, <meta>, <title>, <main>, <header>, <section>, h1-h3, <p>, <strong>, <em>, <u>, <sub>, <sup>, <img>, <a target=_blank>, <footer>
+
+FILES IN THIS FOLDER:
+  - Practical_2.html (main program)
+  - rajat-photo.webp (profile photo used by Practical_2.html)
+  - Practical_2_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Keep rajat-photo.webp in the same folder as Practical_2.html and open the HTML file in a browser.
+
+EXPECTED OUTPUT:
+A personal profile card with photo, name, roll number, About Me, hobbies tags, technical interests and useful links.

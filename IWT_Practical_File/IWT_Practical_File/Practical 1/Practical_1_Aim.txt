@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 1
+==================================================
+
+AIM:
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+KEY CONCEPTS:
+Client-Server architecture, HTTP request/response cycle, Chrome DevTools Network tab
+
+HTML / CSS FEATURES USED:
+Inline CSS diagram built with div/box layout, a table of sample resources (index.html, style.css) with method, status code and content type
+
+FILES IN THIS FOLDER:
+  - Practical_1.html (main program)
+  - Practical_1_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Open Practical_1.html in Chrome > press F12 > Network tab > reload (Ctrl+R) > click a request and inspect Headers (Request Method, Status Code, Content-Type) and Response.
+
+EXPECTED OUTPUT:
+A diagram of Browser (client) <-> Web Server and a table of observed HTTP requests; the DevTools Network tab shows GET requests with status 200 OK.

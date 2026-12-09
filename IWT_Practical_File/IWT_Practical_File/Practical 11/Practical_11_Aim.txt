@@ -1,0 +1,28 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 11
+==================================================
+
+AIM:
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+KEY CONCEPTS:
+Inline, internal and external CSS; selectors, colours, units, typography
+
+HTML / CSS FEATURES USED:
+style attribute, <style> block, <link rel=stylesheet href=style.css>, HEX/RGB colours, px/rem/%/em units, font-family, letter-spacing, line-height
+
+FILES IN THIS FOLDER:
+  - Practical_11.html (main program)
+  - style.css (external stylesheet linked from Practical_11.html)
+  - Practical_11_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Keep Practical_11.html and style.css in the same folder, then open the HTML file.
+
+EXPECTED OUTPUT:
+Page with three boxes, each styled by a different CSS method (inline, internal, external).

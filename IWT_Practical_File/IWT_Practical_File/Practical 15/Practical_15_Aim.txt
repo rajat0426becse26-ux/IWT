@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 15
+==================================================
+
+AIM:
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+KEY CONCEPTS:
+Responsive web design
+
+HTML / CSS FEATURES USED:
+viewport meta tag, vh/vw/rem units, CSS Grid, media queries at max-width 900px (tablet) and 600px (mobile)
+
+FILES IN THIS FOLDER:
+  - Practical_15.html (main program)
+  - Practical_15_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Open Practical_15.html and resize the browser (or use DevTools device toolbar).
+
+EXPECTED OUTPUT:
+News portal grid that changes from 3 columns (desktop) to 2 (tablet) to 1 (mobile).

@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 18
+==================================================
+
+AIM:
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+KEY CONCEPTS:
+Bootstrap 5 grid system and utility classes
+
+HTML / CSS FEATURES USED:
+container, row, col-12 col-md-4 / col-md-8, g-3 gutters, p-*, m-*, bg-*, text-*, border, rounded, shadow-sm, h-100
+
+FILES IN THIS FOLDER:
+  - Practical_18.html (main program)
+  - Practical_18_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Internet connection is required (Bootstrap 5.3.3 is loaded from the jsDelivr CDN). Open Practical_18.html and resize the window.
+
+EXPECTED OUTPUT:
+12-column responsive layout with three equal columns and an 8/4 content-sidebar row.

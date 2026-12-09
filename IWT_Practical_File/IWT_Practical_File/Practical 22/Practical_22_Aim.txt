@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 22
+==================================================
+
+AIM:
+Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files.
+
+KEY CONCEPTS:
+Deploying a static website on GitHub Pages
+
+HTML / CSS FEATURES USED:
+Static index page describing repository structure (index.html, css/style.css, images/)
+
+FILES IN THIS FOLDER:
+  - Practical_22.html (main program)
+  - Practical_22_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Create a public GitHub repository > upload files (rename Practical_22.html to index.html) > Settings > Pages > Source: main branch > Save > open the generated github.io URL.
+
+EXPECTED OUTPUT:
+Portfolio page that explains how the site is hosted from the main branch.

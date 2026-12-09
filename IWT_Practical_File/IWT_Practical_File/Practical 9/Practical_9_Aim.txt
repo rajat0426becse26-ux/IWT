@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 9
+==================================================
+
+AIM:
+Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+
+KEY CONCEPTS:
+UI/UX principles: consistent navigation, structured sections, feedback messages
+
+HTML / CSS FEATURES USED:
+Header with nav menu, CSS Grid two-column cards, .btn buttons with hover, query form with required fields, success/info feedback boxes
+
+FILES IN THIS FOLDER:
+  - Practical_9.html (main program)
+  - Practical_9_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Open Practical_9.html and use the navigation links, buttons and form.
+
+EXPECTED OUTPUT:
+Student portal with Quick Actions card (success message) and Submit Query form (info message).

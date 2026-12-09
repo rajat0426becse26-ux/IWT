@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 5
+==================================================
+
+AIM:
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+KEY CONCEPTS:
+HTML5 multimedia: images, audio and video
+
+HTML / CSS FEATURES USED:
+<figure>, <figcaption>, <img> (SVG data URI, alt, width/height), <audio controls>, <video controls poster>, multiple <source> formats
+
+FILES IN THIS FOLDER:
+  - Practical_5.html (main program)
+  - Practical_5_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Open Practical_5.html. The banner image and video poster are embedded as SVG data URIs. To play media, place event-theme.mp3/.ogg and techfest-promo.mp4/.webm in an 'assets' folder next to the HTML file.
+
+EXPECTED OUTPUT:
+TechFest 2026 event page showing a banner, an audio player and a video player (media files are optional placeholders).

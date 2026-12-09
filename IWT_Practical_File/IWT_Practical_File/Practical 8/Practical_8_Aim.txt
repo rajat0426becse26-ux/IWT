@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 8
+==================================================
+
+AIM:
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+KEY CONCEPTS:
+SEO basics, meta tags, favicon, page title
+
+HTML / CSS FEATURES USED:
+meta description, keywords, author, robots, viewport, <title>, <link rel=icon> (SVG data URI), semantic header/main/section/article/footer, proper h1-h2 hierarchy
+
+FILES IN THIS FOLDER:
+  - Practical_8.html (main program)
+  - Practical_8_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Open Practical_8.html; observe the tab title/favicon; use View Page Source to inspect the meta tags.
+
+EXPECTED OUTPUT:
+IWT online course page with SEO-friendly head section and favicon.

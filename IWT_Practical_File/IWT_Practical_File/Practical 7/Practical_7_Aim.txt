@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 7
+==================================================
+
+AIM:
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+KEY CONCEPTS:
+HTML5 built-in form validation
+
+HTML / CSS FEATURES USED:
+required, pattern, minlength, maxlength, min, max, type=email, type=number, :valid / :invalid CSS pseudo-classes
+
+FILES IN THIS FOLDER:
+  - Practical_7.html (main program)
+  - Practical_7_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Open Practical_7.html, enter invalid data (short name, 9-digit roll no., wrong email, age outside 17-25) and press Validate & Submit to see browser messages.
+
+EXPECTED OUTPUT:
+Registration form that blocks submission and highlights invalid fields (red) and valid fields (green).

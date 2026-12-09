@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+Practical File - Batch 2026, B.E. (CSE), Chitkara University, Punjab
+Submitted by: Rajat | Roll No.: 2610990426 | Group: G13 | Sem: 1st
+Submitted to: Dr. Aman Thakur, Assistant Professor, CSE
+
+==================================================
+EXPERIMENT NO. 23
+==================================================
+
+AIM:
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+KEY CONCEPTS:
+Website maintenance: content update, link checking, validation, accessibility and responsiveness checks
+
+HTML / CSS FEATURES USED:
+Updated lab schedule table, verified external links (target=_blank), navigation anchors
+
+FILES IN THIS FOLDER:
+  - Practical_23.html (main program)
+  - Practical_23_Aim.txt (this file)
+
+HOW TO RUN / OBSERVE:
+Open Practical_23.html, click every link, then validate HTML/CSS and test at different screen sizes.
+
+EXPECTED OUTPUT:
+Updated department page with schedule table and verified links.
